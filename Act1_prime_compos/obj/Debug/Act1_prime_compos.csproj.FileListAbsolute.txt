@@ -1,0 +1,7 @@
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\bin\Debug\Act1_prime_compos.exe.config
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\bin\Debug\Act1_prime_compos.exe
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\bin\Debug\Act1_prime_compos.pdb
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\obj\Debug\Act1_prime_compos.csproj.AssemblyReference.cache
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\obj\Debug\Act1_prime_compos.csproj.CoreCompileInputs.cache
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\obj\Debug\Act1_prime_compos.exe
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\Act1_prime_compos\obj\Debug\Act1_prime_compos.pdb

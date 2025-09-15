@@ -1,0 +1,7 @@
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\bin\Debug\currency.exe.config
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\bin\Debug\currency.exe
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\bin\Debug\currency.pdb
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\obj\Debug\currency.csproj.AssemblyReference.cache
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\obj\Debug\currency.csproj.CoreCompileInputs.cache
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\obj\Debug\currency.exe
+C:\Users\arjay\OneDrive\Desktop\SeatWork1\currency\obj\Debug\currency.pdb
